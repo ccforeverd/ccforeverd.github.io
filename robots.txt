@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://ccforeverd.github.io/sitemap-index.xml
